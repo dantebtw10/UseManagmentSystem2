@@ -11,3 +11,7 @@ public class UserManager
         _count = _users.Count;
     }
 }
+public bool RemoveUser(string username)
+{
+    return _users.Remove(username);
+}
