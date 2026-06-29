@@ -1,18 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
-namespace UseManagmentSystem1
-{
-    internal class UserManager
-    {
-    }
-}
 public class UserManager
 {
-    private List _users = new List();
+    private List<string> _users = new List<string>();
 
     public void AddUser(string username)
     {
